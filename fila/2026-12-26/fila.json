@@ -347,6 +347,119 @@
    ]
   },
   {
+   "ordem": 4,
+   "arquivo": "192_salario.mp4",
+   "titulo": "Meu chefe mandou o salário de todo mundo no grupo 😶",
+   "legenda": "Ele apagou em nove segundos. Eu abri em cinco. 😶\nE o cara que eu ensinei ganha mil a mais que eu.\nMas esse salário não vazou sem querer.\n1️⃣ Conta o segredo pros colegas\n2️⃣ Fica quieto e sai de fininho\nVota aí: a parte 2 sai do mais votado.\nManda pra quem trabalha com você.\n#trabalho #salário #chefe #jápensou",
+   "duracao_s": 42.5,
+   "tamanho_mb": 9.11,
+   "youtube": true,
+   "voto_1_ou_2": true,
+   "nota": 100,
+   "itens": [
+    {
+     "item": 1,
+     "pontos": 5,
+     "prova": "grupo da firma com o arquivo SALÁRIO DE TODO MUNDO"
+    },
+    {
+     "item": 2,
+     "pontos": 5,
+     "prova": "fala aos 0,00 s: \"Meu chefe mandou o salário de todo mundo no grupo\""
+    },
+    {
+     "item": 3,
+     "pontos": 5,
+     "prova": "quadros de 0, 1 e 2 s vistos: grupo da firma com o arquivo SALÁRIO DE TODO MUNDO"
+    },
+    {
+     "item": 4,
+     "pontos": 5,
+     "prova": "descobrir que o novato ganha mais"
+    },
+    {
+     "item": 5,
+     "pontos": 5,
+     "prova": "fala lida cena a cena: cada uma responde à anterior"
+    },
+    {
+     "item": 6,
+     "pontos": 5,
+     "prova": "maior intervalo sem cena nova: 4.7 s"
+    },
+    {
+     "item": 7,
+     "pontos": 5,
+     "prova": "53%: o chefe mandou de propósito"
+    },
+    {
+     "item": 8,
+     "pontos": 5,
+     "prova": "ele pede, ganha o aumento e acha a fila na porta"
+    },
+    {
+     "item": 9,
+     "pontos": 5,
+     "prova": "1.7 s depois da última palavra"
+    },
+    {
+     "item": 10,
+     "pontos": 5,
+     "prova": "grupo do celular, planilha, corredor do escritório, sala do chefe"
+    },
+    {
+     "item": 11,
+     "pontos": 5,
+     "prova": "folha de 21 quadros vista: roupa igual do começo ao fim"
+    },
+    {
+     "item": 12,
+     "pontos": 5,
+     "prova": "folha vista: rostos, textos e legenda livres da coluna de botões"
+    },
+    {
+     "item": 13,
+     "pontos": 5,
+     "prova": "tempo de cada palavra vem da própria voz; texto lido inteiro"
+    },
+    {
+     "item": 14,
+     "pontos": 5,
+     "prova": "fala lida inteira: frases curtas, sem narração de efeito"
+    },
+    {
+     "item": 15,
+     "pontos": 5,
+     "prova": "sem silêncio acima do limite; -14.7 LUFS, pico -1.4 dBTP; a trilha baixa sozinha sob a voz"
+    },
+    {
+     "item": 16,
+     "pontos": 5,
+     "prova": "descobrir quanto o colega ganha"
+    },
+    {
+     "item": 17,
+     "pontos": 5,
+     "prova": "título e legenda só dizem o que acontece no vídeo"
+    },
+    {
+     "item": 18,
+     "pontos": 5,
+     "prova": "desenho, trilha e efeitos feitos no motor; sem marca ou imagem de terceiros; narrador brasileiro (pt-BR)"
+    },
+    {
+     "item": 19,
+     "pontos": 5,
+     "prova": "escritório; salário; fila na porta do chefe"
+    },
+    {
+     "item": 20,
+     "pontos": 5,
+     "prova": "1080x1920, 42.5 s, sem marca-d'água, tema da semana de 26/12"
+    }
+   ]
+  },
+  {
    "ordem": 5,
    "arquivo": "191_nota.mp4",
    "titulo": "Eu fiquei com o 10 do meu amigo, e ele não quer que eu conte",
@@ -569,6 +682,571 @@
      "item": 20,
      "pontos": 5,
      "prova": "1080x1920, 37.5 s, sem marca-d'água, tema da semana de 26/12"
+    }
+   ]
+  },
+  {
+   "ordem": 7,
+   "arquivo": "193_conta.mp4",
+   "titulo": "Comi só uma salada e a minha parte deu R$ 180 🥗",
+   "legenda": "Eu comi uma salada. A minha parte deu 180 reais. 🥗\nEu ia reclamar. Até o Gustavo lembrar do mês passado.\nNo seu grupo é como?\n1️⃣ Divide igual\n2️⃣ Cada um paga o seu\nMês que vem tem parte 2. Marca quem sempre pede mais.\n#amigos #restaurante #dividiraconta #jápensou",
+   "duracao_s": 38.0,
+   "tamanho_mb": 9.03,
+   "youtube": false,
+   "voto_1_ou_2": true,
+   "nota": 100,
+   "itens": [
+    {
+     "item": 1,
+     "pontos": 5,
+     "prova": "salada na frente dele, pilha de carne na dos amigos e a conta de R$ 180"
+    },
+    {
+     "item": 2,
+     "pontos": 5,
+     "prova": "fala aos 0,00 s: \"Eu comi uma salada, e a minha parte deu cento e oitenta\""
+    },
+    {
+     "item": 3,
+     "pontos": 5,
+     "prova": "quadros de 0, 1 e 2 s vistos: salada na frente dele, pilha de carne na dos amigos e a conta de R$ 180"
+    },
+    {
+     "item": 4,
+     "pontos": 5,
+     "prova": "dividir igual o que ninguém comeu igual"
+    },
+    {
+     "item": 5,
+     "pontos": 5,
+     "prova": "fala lida cena a cena: cada uma responde à anterior"
+    },
+    {
+     "item": 6,
+     "pontos": 5,
+     "prova": "maior intervalo sem cena nova: 4.1 s"
+    },
+    {
+     "item": 7,
+     "pontos": 5,
+     "prova": "51%: no mês passado quem comeu os quatro pratos foi ele"
+    },
+    {
+     "item": 8,
+     "pontos": 5,
+     "prova": "ele paga quieto e se vinga na sobremesa"
+    },
+    {
+     "item": 9,
+     "pontos": 5,
+     "prova": "1.9 s depois da última palavra"
+    },
+    {
+     "item": 10,
+     "pontos": 5,
+     "prova": "restaurante do começo ao fim"
+    },
+    {
+     "item": 11,
+     "pontos": 5,
+     "prova": "folha de 21 quadros vista: roupa igual do começo ao fim"
+    },
+    {
+     "item": 12,
+     "pontos": 5,
+     "prova": "folha vista: rostos, textos e legenda livres da coluna de botões"
+    },
+    {
+     "item": 13,
+     "pontos": 5,
+     "prova": "tempo de cada palavra vem da própria voz; texto lido inteiro"
+    },
+    {
+     "item": 14,
+     "pontos": 5,
+     "prova": "fala lida inteira: frases curtas, sem narração de efeito"
+    },
+    {
+     "item": 15,
+     "pontos": 5,
+     "prova": "sem silêncio acima do limite; -14.5 LUFS, pico -1.3 dBTP; a trilha baixa sozinha sob a voz"
+    },
+    {
+     "item": 16,
+     "pontos": 5,
+     "prova": "o amigo que come mais e propõe dividir"
+    },
+    {
+     "item": 17,
+     "pontos": 5,
+     "prova": "título e legenda só dizem o que acontece no vídeo"
+    },
+    {
+     "item": 18,
+     "pontos": 5,
+     "prova": "desenho, trilha e efeitos feitos no motor; sem marca ou imagem de terceiros; narrador brasileiro (pt-BR)"
+    },
+    {
+     "item": 19,
+     "pontos": 5,
+     "prova": "restaurante; conta; vingança na sobremesa"
+    },
+    {
+     "item": 20,
+     "pontos": 5,
+     "prova": "1080x1920, 38.0 s, sem marca-d'água, tema da semana de 26/12"
+    }
+   ]
+  },
+  {
+   "ordem": 8,
+   "arquivo": "190_cinquenta.mp4",
+   "titulo": "Minha vó deu 50 pra mim e 100 pro meu primo 💸",
+   "legenda": "Cinquenta pra mim. Cem pro meu primo. Na mesma hora, na minha cara. 💸\nEu parei de ir no almoço de domingo.\nAí ela ligou.\nNa sua família, quem é o favorito? Conta aqui.\nManda pro primo favorito. 💛\n#vó #primos #família #jápensou",
+   "duracao_s": 41.2,
+   "tamanho_mb": 8.97,
+   "youtube": true,
+   "voto_1_ou_2": false,
+   "nota": 100,
+   "itens": [
+    {
+     "item": 1,
+     "pontos": 5,
+     "prova": "a avó entre os dois netos, um com 50 e outro com 100"
+    },
+    {
+     "item": 2,
+     "pontos": 5,
+     "prova": "fala aos 0,00 s: \"Minha vó deu cinquenta pra mim, e cem pro meu primo\""
+    },
+    {
+     "item": 3,
+     "pontos": 5,
+     "prova": "quadros de 0, 1 e 2 s vistos: a avó entre os dois netos, um com 50 e outro com 100"
+    },
+    {
+     "item": 4,
+     "pontos": 5,
+     "prova": "a desconfiança de ter um neto favorito"
+    },
+    {
+     "item": 5,
+     "pontos": 5,
+     "prova": "fala lida cena a cena: cada uma responde à anterior"
+    },
+    {
+     "item": 6,
+     "pontos": 5,
+     "prova": "maior intervalo sem cena nova: 4.2 s"
+    },
+    {
+     "item": 7,
+     "pontos": 5,
+     "prova": "62%: os cem eram um empréstimo que pagou o tênis dele"
+    },
+    {
+     "item": 8,
+     "pontos": 5,
+     "prova": "ele devolve os 50 ao primo e a avó responde quem é o favorito"
+    },
+    {
+     "item": 9,
+     "pontos": 5,
+     "prova": "1.8 s depois da última palavra"
+    },
+    {
+     "item": 10,
+     "pontos": 5,
+     "prova": "sala da avó, cozinha, quarto"
+    },
+    {
+     "item": 11,
+     "pontos": 5,
+     "prova": "folha de 21 quadros vista: roupa igual do começo ao fim"
+    },
+    {
+     "item": 12,
+     "pontos": 5,
+     "prova": "folha vista: rostos, textos e legenda livres da coluna de botões"
+    },
+    {
+     "item": 13,
+     "pontos": 5,
+     "prova": "tempo de cada palavra vem da própria voz; texto lido inteiro"
+    },
+    {
+     "item": 14,
+     "pontos": 5,
+     "prova": "fala lida inteira: frases curtas, sem narração de efeito"
+    },
+    {
+     "item": 15,
+     "pontos": 5,
+     "prova": "sem silêncio acima do limite; -13.9 LUFS, pico -1.2 dBTP; a trilha baixa sozinha sob a voz"
+    },
+    {
+     "item": 16,
+     "pontos": 5,
+     "prova": "ciúme entre primos"
+    },
+    {
+     "item": 17,
+     "pontos": 5,
+     "prova": "título e legenda só dizem o que acontece no vídeo"
+    },
+    {
+     "item": 18,
+     "pontos": 5,
+     "prova": "desenho, trilha e efeitos feitos no motor; sem marca ou imagem de terceiros; narrador brasileiro (pt-BR)"
+    },
+    {
+     "item": 19,
+     "pontos": 5,
+     "prova": "cozinha da avó; ciúme; louça para lavar"
+    },
+    {
+     "item": 20,
+     "pontos": 5,
+     "prova": "1080x1920, 41.2 s, sem marca-d'água, tema da semana de 26/12"
+    }
+   ]
+  },
+  {
+   "ordem": 9,
+   "arquivo": "189_tiobeto.mp4",
+   "titulo": "O grupo era SEM o tio Beto, e adicionaram o tio Beto 😬",
+   "legenda": "O grupo era \"Churrasco sem o tio Beto\". Adivinha quem a minha tia adicionou. 😬\nEle mandou um áudio de quatro minutos.\nE levou carne pra trinta pessoas.\nNa sua família também tem um grupo secreto? Conta aqui.\nManda no grupo da família. No grupo certo.\n#família #churrasco #grupodafamília #jápensou",
+   "duracao_s": 44.9,
+   "tamanho_mb": 9.07,
+   "youtube": false,
+   "voto_1_ou_2": false,
+   "nota": 100,
+   "itens": [
+    {
+     "item": 1,
+     "pontos": 5,
+     "prova": "grupo CHURRASCO SEM O TIO BETO e o tio Beto sendo adicionado"
+    },
+    {
+     "item": 2,
+     "pontos": 5,
+     "prova": "fala aos 0,00 s: \"O grupo era sem o tio Beto. E adicionaram o tio Beto\""
+    },
+    {
+     "item": 3,
+     "pontos": 5,
+     "prova": "quadros de 0, 1 e 2 s vistos: grupo CHURRASCO SEM O TIO BETO e o tio Beto sendo adicionado"
+    },
+    {
+     "item": 4,
+     "pontos": 5,
+     "prova": "ser colocado no grupo que fala mal de você"
+    },
+    {
+     "item": 5,
+     "pontos": 5,
+     "prova": "fala lida cena a cena: cada uma responde à anterior"
+    },
+    {
+     "item": 6,
+     "pontos": 5,
+     "prova": "maior intervalo sem cena nova: 4.4 s"
+    },
+    {
+     "item": 7,
+     "pontos": 5,
+     "prova": "66%: ele leu o nome e também tem um grupo sem a tia Rosa"
+    },
+    {
+     "item": 8,
+     "pontos": 5,
+     "prova": "o narrador estava nos dois grupos e tem que pedir desculpa"
+    },
+    {
+     "item": 9,
+     "pontos": 5,
+     "prova": "1.7 s depois da última palavra"
+    },
+    {
+     "item": 10,
+     "pontos": 5,
+     "prova": "grupo no celular, cozinha, quintal do churrasco"
+    },
+    {
+     "item": 11,
+     "pontos": 5,
+     "prova": "folha de 21 quadros vista: roupa igual do começo ao fim"
+    },
+    {
+     "item": 12,
+     "pontos": 5,
+     "prova": "folha vista: rostos, textos e legenda livres da coluna de botões"
+    },
+    {
+     "item": 13,
+     "pontos": 5,
+     "prova": "tempo de cada palavra vem da própria voz; texto lido inteiro"
+    },
+    {
+     "item": 14,
+     "pontos": 5,
+     "prova": "fala lida inteira: frases curtas, sem narração de efeito"
+    },
+    {
+     "item": 15,
+     "pontos": 5,
+     "prova": "sem silêncio acima do limite; -14.3 LUFS, pico -1.1 dBTP; a trilha baixa sozinha sob a voz"
+    },
+    {
+     "item": 16,
+     "pontos": 5,
+     "prova": "grupo da família criado sem um parente"
+    },
+    {
+     "item": 17,
+     "pontos": 5,
+     "prova": "título e legenda só dizem o que acontece no vídeo"
+    },
+    {
+     "item": 18,
+     "pontos": 5,
+     "prova": "desenho, trilha e efeitos feitos no motor; sem marca ou imagem de terceiros; narrador brasileiro (pt-BR)"
+    },
+    {
+     "item": 19,
+     "pontos": 5,
+     "prova": "quintal; grupo secreto; o culpado é quem conta"
+    },
+    {
+     "item": 20,
+     "pontos": 5,
+     "prova": "1080x1920, 44.9 s, sem marca-d'água, tema da semana de 26/12"
+    }
+   ]
+  },
+  {
+   "ordem": 10,
+   "arquivo": "194_alianca.mp4",
+   "titulo": "Ela achou uma aliança no casaco dele. Não servia nela 💍",
+   "legenda": "Ela achou uma aliança no casaco do namorado. Só que não servia nela. 💍\nNa sexta, ela foi atrás dele.\nE ele entrou na casa da mãe dela.\nVocê ia atrás, ou perguntava na hora?\nManda pra quem tá enrolando pra casar. 👀\n#namoro #casamento #sogra #jápensou",
+   "duracao_s": 33.8,
+   "tamanho_mb": 9.06,
+   "youtube": false,
+   "voto_1_ou_2": false,
+   "nota": 100,
+   "itens": [
+    {
+     "item": 1,
+     "pontos": 5,
+     "prova": "ela com a aliança na mão ao lado do CASACO DELE"
+    },
+    {
+     "item": 2,
+     "pontos": 5,
+     "prova": "fala aos 0,00 s: \"Ela achou uma aliança no casaco do namorado\""
+    },
+    {
+     "item": 3,
+     "pontos": 5,
+     "prova": "quadros de 0, 1 e 2 s vistos: ela com a aliança na mão ao lado do CASACO DELE"
+    },
+    {
+     "item": 4,
+     "pontos": 5,
+     "prova": "aliança que não serve nela"
+    },
+    {
+     "item": 5,
+     "pontos": 5,
+     "prova": "fala lida cena a cena: cada uma responde à anterior"
+    },
+    {
+     "item": 6,
+     "pontos": 5,
+     "prova": "maior intervalo sem cena nova: 3.8 s"
+    },
+    {
+     "item": 7,
+     "pontos": 5,
+     "prova": "57%: a aliança era a dele, ele treinava usar"
+    },
+    {
+     "item": 8,
+     "pontos": 5,
+     "prova": "ele faz o pedido e a mãe responde antes dela"
+    },
+    {
+     "item": 9,
+     "pontos": 5,
+     "prova": "1.8 s depois da última palavra"
+    },
+    {
+     "item": 10,
+     "pontos": 5,
+     "prova": "quarto, rua à noite, porta e sala da mãe"
+    },
+    {
+     "item": 11,
+     "pontos": 5,
+     "prova": "folha de 21 quadros vista: roupa igual do começo ao fim"
+    },
+    {
+     "item": 12,
+     "pontos": 5,
+     "prova": "folha vista: rostos, textos e legenda livres da coluna de botões"
+    },
+    {
+     "item": 13,
+     "pontos": 5,
+     "prova": "tempo de cada palavra vem da própria voz; texto lido inteiro"
+    },
+    {
+     "item": 14,
+     "pontos": 5,
+     "prova": "fala lida inteira: frases curtas, sem narração de efeito"
+    },
+    {
+     "item": 15,
+     "pontos": 5,
+     "prova": "sem silêncio acima do limite; -14.2 LUFS, pico -1.3 dBTP; a trilha baixa sozinha sob a voz"
+    },
+    {
+     "item": 16,
+     "pontos": 5,
+     "prova": "desconfiar do namorado que fala baixinho"
+    },
+    {
+     "item": 17,
+     "pontos": 5,
+     "prova": "título e legenda só dizem o que acontece no vídeo"
+    },
+    {
+     "item": 18,
+     "pontos": 5,
+     "prova": "desenho, trilha e efeitos feitos no motor; sem marca ou imagem de terceiros; narrador brasileiro (pt-BR)"
+    },
+    {
+     "item": 19,
+     "pontos": 5,
+     "prova": "rua à noite; ciúme; pedido de casamento"
+    },
+    {
+     "item": 20,
+     "pontos": 5,
+     "prova": "1080x1920, 33.8 s, sem marca-d'água, tema da semana de 26/12"
+    }
+   ]
+  },
+  {
+   "ordem": 11,
+   "arquivo": "168_fatura.mp4",
+   "titulo": "E se a fatura mostrasse o motivo da compra? 🧾",
+   "legenda": "E se a fatura mostrasse o motivo de cada compra? 🧾\nO tio esqueceu a data. O vizinho comprou primeiro.\nE a minha vó pagava trinta reais por mês num telefone que ninguém usava.\nO que ia aparecer na sua? Conta aqui.\nManda pra quem você tem saudade de ouvir. 💛\n#fatura #vó #saudade #jápensou",
+   "duracao_s": 42.8,
+   "tamanho_mb": 9.04,
+   "youtube": false,
+   "voto_1_ou_2": false,
+   "nota": 100,
+   "itens": [
+    {
+     "item": 1,
+     "pontos": 5,
+     "prova": "fatura com MOTIVO: O VIZINHO COMPROU e o homem assustado"
+    },
+    {
+     "item": 2,
+     "pontos": 5,
+     "prova": "fala aos 0,00 s: \"E se a fatura mostrasse o motivo de cada compra?\""
+    },
+    {
+     "item": 3,
+     "pontos": 5,
+     "prova": "quadros de 0, 1 e 2 s vistos: fatura com MOTIVO: O VIZINHO COMPROU e o homem assustado"
+    },
+    {
+     "item": 4,
+     "pontos": 5,
+     "prova": "o motivo escondido de um gasto"
+    },
+    {
+     "item": 5,
+     "pontos": 5,
+     "prova": "fala lida cena a cena: cada uma responde à anterior"
+    },
+    {
+     "item": 6,
+     "pontos": 5,
+     "prova": "maior intervalo sem cena nova: 4.9 s"
+    },
+    {
+     "item": 7,
+     "pontos": 5,
+     "prova": "51%: a linha era para ouvir a voz do avô"
+    },
+    {
+     "item": 8,
+     "pontos": 5,
+     "prova": "ele não cancela e a fatura dele mostra as ligações"
+    },
+    {
+     "item": 9,
+     "pontos": 5,
+     "prova": "1.7 s depois da última palavra"
+    },
+    {
+     "item": 10,
+     "pontos": 5,
+     "prova": "sala, cozinha, poltrona vazia, telefone"
+    },
+    {
+     "item": 11,
+     "pontos": 5,
+     "prova": "folha de 21 quadros vista: roupa igual do começo ao fim"
+    },
+    {
+     "item": 12,
+     "pontos": 5,
+     "prova": "folha vista: rostos, textos e legenda livres da coluna de botões"
+    },
+    {
+     "item": 13,
+     "pontos": 5,
+     "prova": "tempo de cada palavra vem da própria voz; texto lido inteiro"
+    },
+    {
+     "item": 14,
+     "pontos": 5,
+     "prova": "fala lida inteira: frases curtas, sem narração de efeito"
+    },
+    {
+     "item": 15,
+     "pontos": 5,
+     "prova": "sem silêncio acima do limite; -14.3 LUFS, pico -1.3 dBTP; a trilha baixa sozinha sob a voz"
+    },
+    {
+     "item": 16,
+     "pontos": 5,
+     "prova": "conta que alguém paga por saudade"
+    },
+    {
+     "item": 17,
+     "pontos": 5,
+     "prova": "título e legenda só dizem o que acontece no vídeo"
+    },
+    {
+     "item": 18,
+     "pontos": 5,
+     "prova": "desenho, trilha e efeitos feitos no motor; sem marca ou imagem de terceiros; narrador brasileiro (pt-BR)"
+    },
+    {
+     "item": 19,
+     "pontos": 5,
+     "prova": "sala da avó com telefone; luto; recado na caixa postal"
+    },
+    {
+     "item": 20,
+     "pontos": 5,
+     "prova": "1080x1920, 42.8 s, sem marca-d'água, tema da semana de 26/12"
     }
    ]
   }
